@@ -1,3 +1,15 @@
+# v1.22.0 (Tue Dec 22 2026)
+
+#### 🚀  Enhancement
+
+- chore: remove acronym commands [#336](https://github.com/artsy/cli/pull/336) ([@anandaroop](https://github.com/anandaroop))
+
+#### Authors: 1
+
+- Anandaroop Roy ([@anandaroop](https://github.com/anandaroop))
+
+---
+
 # v1.21.0 (Fri Nov 13 2026)
 
 #### 🚀  Enhancement
